@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coffee shop website</title> 
+</head>
+<style>
+ body{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .logo a{
+       color:#4B2E1E;	
+       text-transform:uppercase;
+       font-weight: bold;
+       font-size:x-large;
+    }
+    nav{
+      background-color:#F3E2C7;
+       border-top:1px solid #8B5E3C;
+      border-bottom:8px solid #8B5E3C;
+      box-shadow: 3px 3px 3px 3px rgba(101, 60, 60, 0.644);
+      width:100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between; 
+    }
+
+   nav {
+    position: sticky;
+    top: 0px;
+    padding-bottom: 10px;
+   
+}
+
+    nav li{
+        display: inline-block;
+        margin: 0 20px; 
+         margin-left:0px;
+        list-style-type: none;
+
+    }
+    nav a{
+        color:#4B2E1E	;
+        text-decoration: none;
+        text-transform:capitalize;
+        
+    }
+    nav  li a:hover{
+         background-color:#4B2E1E		;
+       color:#F3E2C7;
+        border:1px solid #8B5E3C;
+        padding:0.5rem;
+        border-radius: 5px;
+       transition: color 0.3s ease;
+       
+              box-shadow: 3px 3px 3px 3px rgba(0, 0, 0, 0.644);
+
+    }
+    .menu-line{
+         height: 3px;
+         width: 20px;
+         background-color:#4B2E1E;
+         margin-bottom: 3px;
+    } 
+    .menu{
+        cursor: pointer;
+        display: none;
+    }
+    section {
+  scroll-margin-top: 90px; /* Adjust based on your nav height */
+}
+
+
+
+    @media all and (max-width:640px){
+        nav{
+            flex-direction: column ;
+        }
+        nav li{
+            display: block;
+            padding:10px 0;
+        }
+       
+        .logo{
+            align-self: flex-start;
+            margin: 10px 0px 0px 20px;  
+        }
+        .menu{
+            display: block;
+            position: absolute;
+            right: 20px;
+            top:15px;
+        }
+     ul {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease-in-out;
+  text-align: center;
+  padding: 0;
+}
+    nav  li a:hover{
+         background-color:#4B2E1E		;
+       color:#F3E2C7;
+        border:1px solid #8B5E3C;
+        padding:0.5rem;
+        border-radius: 5px;
+       transition: color 0.3s ease;
+       
+              box-shadow: 3px 3px 3px 3px rgba(0, 0, 0, 0.644);
+
+    }
+
+ul.showmenu {
+  max-height: 500px; /* Enough to show all items */
+}
+
+    }
+
+/* profile */
+   
+ 
+   .title h2{
+    text-transform: uppercase;
+    color:#4B2E1E		;
+     background-color:#F3E2C7;
+     border:5px solid #8B5E3C;
+      box-shadow: 3px 3px 3px 3px rgba(101, 60, 60, 0.644);
+     /* padding-top: 0.6rem; */
+      padding:0.4rem;
+    width:fit-content;
+    height:fit-content;
+    text-align: center;
+     border-radius:10px;
+    box-shadow: 0px 0px 1px 1px rgba(103, 49, 49, 0.644);
+    margin: 0 auto;
+   }
+
+   #front img{
+       display:flow-root;
+       float:bottom;
+       margin: 0 auto;
+    box-shadow: 0px 0px 1px 5px #4B2E1E	;
+       margin-top: 10px;
+   }
+   #front p{
+    padding:10px;
+    text-align: center;
+    color: #3E2723;
+   }
+   #front b{
+    color: #3E2723;  
+     text-shadow: 1px 1px 3px #886e46; 
+     font-family: Arial, Helvetica, sans-serif;
+   }
+   .infra img{
+    border-radius:20px;
+        padding:3px;
+      margin: 7px;
+    box-shadow: 0px 0px 1px 5px #4B2E1E	;
+     margin-bottom:3rem;
+   }
+    .infra{
+     display: flex;
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+  justify-content:space-evenly;
+  gap: 20px; 
+   }
+    #aboutus img{
+    border-radius:20px;
+        padding:3px;
+      margin: 7px;
+    box-shadow: 0px 0px 1px 5px #4B2E1E	;
+     margin-bottom:3rem;
+   }
+  
+     /* about us */
+
+
+
+
+
+/* Owner Card */
+#owner {
+    border-radius: 10px;
+    width: min-content;
+    padding: 1rem;
+    margin: 0 auto;
+       background-color:#F3E2C7;
+       border-top:1px solid #8B5E3C;
+      border-bottom:8px solid #8B5E3C;
+      box-shadow: 3px 3px 3px 3px rgba(101, 60, 60, 0.644);
+}
+
+
+#owner p {
+  padding: 0;
+  text-align: center;
+    background-color:#4B2E1E		;
+    color:#F3E2C7;
+     border:2px solid #8B5E3C;
+     border-radius:25px ;
+   padding: 2px;
+}
+
+#owner ul {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+    color:#4B2E1E		;
+}
+
+
+
+/* Trainer Cards Container */
+ li{
+  list-style-type: none;
+}
+#chef {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+/* Individual Trainer Card */
+.chefs {
+  border-radius: 10px;
+    width: min-content;
+    padding: 1rem;
+    margin: 0 auto;
+    margin-bottom: 3rem;
+       background-color:#F3E2C7;
+       border-top:1px solid #8B5E3C;
+      border-bottom:8px solid #8B5E3C;
+      box-shadow: 3px 3px 3px 3px rgba(101, 60, 60, 0.644);
+  
+}
+
+.chefs p {
+   padding: 0;
+  text-align: center;
+    background-color:#4B2E1E		;
+    color:#F3E2C7;
+     border:2px solid #8B5E3C;
+     border-radius:25px ;
+   padding: 2px;
+}
+
+.menu-section {
+
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content:space-around;
+  margin: auto;
+}
+
+.menu-card {
+  background-color: #f3e5d8;
+    border:1px solid #8B5E3C;
+      border-bottom:8px solid #8B5E3C;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 300px;
+  height:max-content ;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  margin-top:20px;
+  margin-left: 30px;
+}
+
+.menu-card h3 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  color: #5c4033;
+  text-align: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #c8a97e;
+  font-size: 1rem;
+  color: #3e2f1c;
+ 
+}
+
+th {
+  background-color: #e8d3b9;
+}
+
+   
+   .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+  
+
+    #feedbackCards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+
+    .card {
+        background-color: #8B5E3C;
+       border-top:1px solid #8B5E3C;
+      border-bottom:8px solid #8B5E3C;
+      box-shadow: 3px 3px 3px 3px rgba(101, 60, 60, 0.644);
+      border-radius: 12px;
+      padding: 20px;
+      width: 100%;
+      max-width: 300px;
+      text-align: left;
+      transition: transform 0.3s ease;
+    }
+    footer .title h2{
+        background-color: #8B5E3C;
+         border-radius: 0%;
+    color:#F3E2C7;
+    }
+  
+
+    .card h3 {
+      font-size: 20px;
+      /* margin-bottom: 10px; */
+      
+     color:#F3E2C7;
+    }
+
+    .card p {
+      font-size: 15px;
+      margin-bottom: 6px;
+     color:#F3E2C7;
+    }
+
+    .form-wrapper {
+       background-color:#F3E2C7;
+       border:4px solid #8B5E3C;
+       border-radius: 10px;
+      box-shadow: 3px 3px 3px 3px rgba(101, 60, 60, 0.644);
+      padding: 30px;
+      width:90%;
+      margin: auto;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    form input,
+    form select,
+    form textarea,
+    form button {
+      padding: 12px;
+      font-size: 16px;
+      border: 1px solid var(--border-color);
+      border-radius: 5px;
+      width: 90%;
+      background-color: #fff;
+      color: var(--text-dark);
+    }
+
+    form button {
+      background-color:#7b4b2a ;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    form button:hover {
+      background-color: #5e3820;
+    }
+    d{
+      padding-top: 10px;
+         font-size:x-large;
+       color:#F3E2C7;
+      }
+    @media (max-width: 768px) {
+    
+    d{
+      padding-top: 10px;
+         font-size:x-large;
+       color:#F3E2C7;
+      }
+      .card {
+       background-color: #8B5E3C;
+      border:8px solid #8B5E3C;
+      box-shadow: 3px 3px 3px 3px rgba(101, 60, 60, 0.644);
+      border-radius: 12px;
+      padding: 20px;
+        width:100%;
+      }
+
+      .form-wrapper {
+        max-width: 88%;
+        padding: 20px;
+      }
+
+      form input,
+      form select,
+      form textarea,
+      form button {
+        font-size: 15px;
+        padding: 10px;
+        margin-left:15px;
+      }
+    }
+  
+
+      .detail{
+         margin: 0 auto;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    
+    text-transform:capitalize;
+       background-color:#F3E2C7;
+ 
+      border:8px solid #8B5E3C;
+      box-shadow: 3px 3px 3px 3px rgba(101, 60, 60, 0.644);
+     
+    padding: 2rem;
+    text-align: center;
+    border-radius:5px;
+    width: fit-content;
+   }
+
+   
+</style>
+<body>
+    <nav>
+        <div class="logo">
+            <a href=""> ☕️hot coffee</a>
+        </div>
+        <ul >
+        <li><a href="#profile">profile</a></li>
+        <li><a href="#aboutus">about us</a></li>
+        <li><a href="#menu">menu</a></li>
+        <li><a href="#contactus">contact us</a></li>
+        </ul>
+        <div class="menu">
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+            <div class="menu-line"></div>
+        </div>
+    </nav>
+    <!-- profile -->
+     
+  <main>
+    <!-- Page content -->
+  
+      <section id="profile">
+  
+      <div class="title">
+        <br>
+        <h2>profile</h2>
+        </div>
+        <br>
+        <div id="front">
+          <img width="350" height="250" src="../asset/coffee-front.png"  alt="shop profile">
+         <p><b>Welcome to Hot Coffee– Trichy's</b> First Ultra-Modern Coffee Experience of 2025! Step into a new era of flavor and comfort. Opened in 2025,  Hot Coffee proudly stands as Trichy's first next-gen coffee destination, redefining how the city sips, socializes, and unwinds. Whether you're here for your morning espresso or a late-night latte, we've crafted a space with premium blends, cozy ambiance, and cutting-edge brewing to keep your cup—and your spirit—full.</p>
+        </div>
+        
+        <!-- infrastructure -->
+         <div class="title">
+        <h2>infrastructure</h2>
+        </div>
+        <br>
+        <div class="infra">
+          <img width="300" height="200" src="../asset/shop-interior.png" alt="shop shop-interior-1">
+          <img width="300" height="200" src="../asset/shop-interior-table2.png" alt="shop shop-interior-2">
+          <img width="300" height="200" src="../asset/shop-interior-bakeing.png" alt="shop shop-interior-3">
+          <img width="300" height="200" src="../asset/shop-intwerior-table.png" alt="shop shop-interior-4">
+          
+        </div>
+      </section>
+
+     
+      <!--- aboutus -->
+    <section id="aboutus">
+      
+      <div class="title"> <br>
+        <h2>about us</h2> 
+     </div>  <br>
+     
+     <div id="owner"> 
+       <div class="infra">
+          <img width="300" height="200" src="../asset/coffee-shop-owner-image.png" alt="shop shop-interior-1">
+       </div>
+       <p> <b> owner of The Hot Coffee– Trichy's </b>
+     <ol>
+  <li><strong>Name:</strong> Arun</li>
+  <li><strong>Role:</strong> Owner</li>
+  <li><strong>Experience:</strong> 2 years</li>
+  <li><strong>Specialty:</strong> Business management & customer engagement</li>
+</ol>
+
+     </div>
+      <br>
+      <div id="chef">
+     <div class="chefs">
+         <div class="infra">
+          <img width="300" height="200" src="../asset/bakerimage.png" alt="shop shop-interior-1">
+       </div><p>
+      <b>  Baker of The Hot Coffee– Trichy's</b> 
+   <ol>
+  <li><strong>Name:</strong> Karthik</li>
+  <li><strong>Role:</strong> Baker</li>
+  <li><strong>Experience:</strong> 3 years</li>
+  <li><strong>Specialty:</strong> Artisan breads & rustic loaves</li>
+</ol>
+
+     
+     </div>
+    <div class="chefs">
+         <div class="infra">
+          <img width="300" height="200" src="../asset/coffee-maker-img.png" alt="shop shop-interior-1">
+       </div><p>
+      <b>  Coffee Chef  of The Hot Coffee– Trichy's</b> 
+     <ol>
+  <li><strong>Name:</strong> Ramesh</li>
+  <li><strong>Role:</strong> Coffee Chef</li>
+  <li><strong>Experience:</strong> 4 years</li>
+  <li><strong>Specialty:</strong> Espresso brewing & latte art</li>
+</ol>
+    </div>
+      <div class="chefs">
+           <div class="infra">
+          <img width="300" height="200" src="../asset/wbaker.png" alt="shop shop-interior-1">
+       </div> <p>
+        <b> Pastry Chef of The Hot Coffee– Trichy's</b> 
+ 
+<ol>
+  <li><strong>Name:</strong> Priya</li>
+  <li><strong>Role:</strong> Pastry Chef</li>
+  <li><strong>Experience:</strong> 3 years</li>
+  <li><strong>Specialty:</strong> Croissants, Danish pastries & dessert plating</li>
+</ol>
+     </div>
+     </div> 
+    </section> 
+    
+     <section id="menu">
+      <div class="title">
+        <br>
+        <h2>menu</h2>
+        </div>
+      <div class="menu-section">
+
+    <!-- Coffee Varieties -->
+    <div class="menu-card">
+      <h3>Coffee Varieties</h3>
+      <table>
+        <tr>
+          <th>Item</th>
+          <th>Small</th>
+          
+          <th>Large</th>
+        </tr>
+        <tr>
+          <td>Espresso</td>
+          <td>₹80</td>
+          <td>₹100</td>
+          
+        </tr>
+        <tr>
+          <td>Cappuccino</td>
+          <td>₹100</td>
+          <td>₹120</td>
+         
+        </tr>
+        <tr>
+          <td>Latte</td>
+          <td>₹90</td>
+          <td>₹110</td>
+          
+        </tr>
+      </table>
+    </div>
+
+    <!-- Baking Specials -->
+    <div class="menu-card">
+      <h3>Baking Specials</h3>
+      <table>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Banana Bread</td>
+          <td>₹80</td>
+        </tr>
+        <tr>
+          <td>Chocolate Muffin</td>
+          <td>₹90</td>
+        </tr>
+        <tr>
+          <td>Garlic Croissant</td>
+          <td>₹100</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Pastry Delights -->
+    <div class="menu-card">
+      <h3>Pastry Delights</h3>
+      <table>
+        <tr>
+          <th>Item</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Strawberry Tart</td>
+          <td>₹120</td>
+        </tr>
+        <tr>
+          <td>Blueberry Cheesecake</td>
+          <td>₹150</td>
+        </tr>
+        <tr>
+          <td>Chocolate Éclair</td>
+          <td>₹130</td>
+        </tr>
+      </table>
+    </div>
+
+  </div>
+
+    <div class="title"> <br>
+        <h2>reviews</h2> 
+     </div>  <br>
+      <div id="feedbackCards">
+      <!-- Cards will be injected here -->
+    </div>
+    </section>
+      </main>
+
+
+      <!-- contact us -->
+    
+    <section id="contactus">
+       <div class="title">
+        <br>
+        <h2>contact us</h2>
+        </div>
+        <footer>
+        <div class="d">
+<div class="detail">
+    <strong><h3> <span>opening hours:</span> everyday 7 a.m to 10 p.m</h2></strong></marquee>
+    <strong><h3 > <span>address:</span> trichy main road,trichy-08</h2></strong></marquee>
+     <strong><h3><span>phone-no:</span> 23456-73457</h2></strong></marquee>
+    </div>
+    
+    <div class="form-wrapper">
+      <form id="feedbackForm">
+         <div class="title">
+      
+        <h2> give your reviews</h2>
+        <br>
+        </div>
+        <input type="text" id="name" placeholder="Your Name" required />
+        <select id="rating" required>
+          <option value="">Rate us</option>
+          <option value="⭐">⭐</option>
+          <option value="⭐⭐">⭐⭐</option>
+          <option value="⭐⭐⭐">⭐⭐⭐</option>
+          <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+          <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+        </select>
+        <textarea id="message" rows="4" placeholder="Your Feedback" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+
+</footer>
+</body>
+<script>
+  // script for responsive
+   const menu = document.querySelector('.menu');
+const menulist = document.querySelector('nav ul');
+  const navLinks = document.querySelectorAll('nav ul li a');
+
+menu.addEventListener('click', () => {
+    menulist.classList.toggle('showmenu'); // Toggle on the UL, not the menu icon
+});
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      // Only collapse menu if it's currently shown
+      if (menulist.classList.contains('showmenu')) {
+        menulist.classList.remove('showmenu');
+      }
+    });
+  });
+
+
+// script for feed back form
+
+  const nameInput = document.getElementById("name");
+    const ratingInput = document.getElementById("rating");
+    const messageInput = document.getElementById("message");
+    const feedbackCards = document.getElementById("feedbackCards");
+
+    function loadFeedback() {
+      const stored = JSON.parse(localStorage.getItem("feedbackList")) || [];
+      feedbackCards.innerHTML = "";
+      stored.forEach(data => addCard(data.name, data.rating, data.message));
+    }
+
+    function addCard(name, rating, message) {
+      const card = document.createElement("div");
+      card.className = "card";
+      card.innerHTML = `<h3> ${name}</h3><p>Rating:  ${rating}</p><d> ${message}</d>`;
+      feedbackCards.appendChild(card);
+    }
+
+    document.getElementById("feedbackForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const name = nameInput.value.trim();
+      const rating = ratingInput.value;
+      const message = messageInput.value.trim();
+
+      if (!name || !rating || !message) {
+        alert("Please fill out all fields.");
+        return;
+      }
+
+      let stored = JSON.parse(localStorage.getItem("feedbackList")) || [];
+      stored.push({ name, rating, message });
+
+      if (stored.length > 3) {
+        stored = stored.slice(-3);
+      }
+
+      localStorage.setItem("feedbackList", JSON.stringify(stored));
+      loadFeedback();
+      this.reset();
+    });
+
+    loadFeedback();
+</script>
+</html>
